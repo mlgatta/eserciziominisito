@@ -118,10 +118,13 @@ a {
 #contatti {
 	width: 50%;
 	float: left;
-	margin-left: auto;
-	margin-right: auto;
 	padding-top: 26px;
-	text-align: center;
+	padding-left: 30px; /* margine interno da sinistra */
+	padding-right: 0;
+	margin-left: 0;
+	margin-right: 0;
+	box-sizing: border-box;
+	text-align: left; /* forza l'allineamento a sinistra */
 }
 
 #footer a:link {
@@ -135,16 +138,17 @@ a {
 #table {
 	width: 50%;
 	float: left;
-	text-align: center;
+	padding-top: 16px;
+	padding-right: 30px; /* stesso margine interno da destra */
+	padding-left: 0;
+	box-sizing: border-box;
 	font-size: 30px;
-	/* padding: 16px 10px 10px 10px; */
 }
 
 table {
-	width: 400px;
-	margin-left: auto;
-	margin-right: auto;
-	padding-top: 16px;
+	width: auto; /* si adatta solo alla larghezza di "11  11  2026" */
+	margin-left: auto; /* spinge tutta la tabella a destra */
+	margin-right: 0;
 }
 
 td {
@@ -152,7 +156,7 @@ td {
 	padding-left: 90px;
 }
 
-@media only screen and (max-width: 768px) {
+@media only screen and (max-width: 895px) {
 	
 	#menu-sx {
 		float: none;
@@ -182,7 +186,7 @@ td {
 	
 }
 
-@media only screen and (max-width: 576px) {
+@media only screen and (max-width: 682px) {
 	#menu-sx {
 		float: none;
 		width: 100%;
@@ -221,6 +225,8 @@ td {
 		float: none;
 		width: 100%;
 		box-sizing: border-box;
+		padding-left: 10px;
+		padding-right: 10px;
 		text-align: center;
 	}
 
@@ -228,15 +234,21 @@ td {
 		padding-top: 15px;
 		padding-bottom: 10px;
 	}
+	
+	#table {
+		padding-top: 5px;
+	}
 
 	table {
-		width: 100%;
-		max-width: 320px;
+		width: auto;
+		margin-left: auto;
+		margin-right: auto;
 		padding-top: 5px;
 	}
 
 	td {
 		text-align: center;
-		padding-left: 0;
+		padding-left: 15px;
+		padding-right: 15px;
 	}
 }
